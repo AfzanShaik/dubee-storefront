@@ -1,0 +1,16 @@
+<svg viewBox="0 0 239 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dubee Electronics">
+  <title>Dubee Electronics</title>
+  <g transform="rotate(-12 30 30)">
+    <path d="M30 27C7 25 2 17 7 9C12 1 24 5 30 27ZM30 27C53 25 58 17 53 9C48 1 36 5 30 27Z" fill="#fff" stroke="#131419" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M11 26Q11 22 17 22H43Q49 22 49 26V31C49 45 40 52 30 57C20 52 11 45 11 31Z" fill="#131419"/>
+    <path d="M12 26H48V31L47.8 33H12.2L12 31ZM14 39H46Q44 43 40 46H20Q16 43 14 39Z" fill="#ffc400"/>
+  </g>
+  <g fill="#131419" transform="translate(67 6)">
+    <path fill-rule="evenodd" d="M23-4H32V22C32 31.5 25 38 16 38C6.7 38 0 31.3 0 22C0 12.2 6.6 6 14.7 6C18.3 6 21.3 7.5 23 9.6ZM8.9 22A7.2 7.7 0 1 0 23.3 22A7.2 7.7 0 1 0 8.9 22Z"/>
+    <path d="M35 6.8H44V22.8C44 27.1 46 29.6 50.1 29.6C54 29.6 56 27.1 56 22.8V6.8H65V22.8C65 32.6 59 38 50 38S35 32.6 35 22.8Z"/>
+    <g transform="translate(100 0) scale(-1 1)"><path fill-rule="evenodd" d="M23-4H32V22C32 31.5 25 38 16 38C6.7 38 0 31.3 0 22C0 12.2 6.6 6 14.7 6C18.3 6 21.3 7.5 23 9.6ZM8.9 22A7.2 7.7 0 1 0 23.3 22A7.2 7.7 0 1 0 8.9 22Z"/></g>
+    <g transform="translate(102 0)"><path fill-rule="evenodd" d="M0 22C0 12.5 6.5 6 16 6C26.3 6 32.5 13.1 31.5 24.6H9.1C9.8 28.5 12.4 30.5 16.6 30.5C19.3 30.5 21.8 29.4 23 27.6H31.1C29.6 34 23.3 38 16.2 38C6.9 38 0 32.1 0 22ZM9.2 18.9H22.7C22.2 15.3 19.4 13.3 16 13.3C12.6 13.3 10 15.2 9.2 18.9Z"/></g>
+    <g transform="translate(135 0)"><path fill-rule="evenodd" d="M0 22C0 12.5 6.5 6 16 6C26.3 6 32.5 13.1 31.5 24.6H9.1C9.8 28.5 12.4 30.5 16.6 30.5C19.3 30.5 21.8 29.4 23 27.6H31.1C29.6 34 23.3 38 16.2 38C6.9 38 0 32.1 0 22ZM9.2 18.9H22.7C22.2 15.3 19.4 13.3 16 13.3C12.6 13.3 10 15.2 9.2 18.9Z"/></g>
+    <text x="1" y="52" font-family="Arial, sans-serif" font-size="10.8" font-weight="700" letter-spacing="5" textLength="166" lengthAdjust="spacing">ELECTRONICS</text>
+  </g>
+</svg>

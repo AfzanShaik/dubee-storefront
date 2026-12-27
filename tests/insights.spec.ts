@@ -1,0 +1,66 @@
+import { expect, test } from '@playwright/test'
+
+const mac = '/products/apple-macbook-air-m4'
+
+test('shows sample buyers, savings and the MacBook price history by day', async ({page}) => {
+  await page.goto(mac)
+  const summary = page.locator('.product .summary')
+  await expect(summary.getByText('Sample data', {exact:true})).toBeVisible()
+  await expect(summary).toContainText('30+ bought in the last 30 days')
+  await expect(summary).toContainText('Save ₹15,000')
+  await expect(summary.getByRole('button', {name:'Price history', exact:true})).toHaveText('Price history')
+  await expect(summary.getByRole('heading', {name:'Key features'})).toBeVisible()
+  const trigger = summary.getByRole('button', { name: /Price history/ })
+  await trigger.click()
+  const dialog = page.getByRole('dialog', {name:'Price history'})
+  await expect(dialog).toContainText('Sample data')
+  await expect(dialog.getByRole('button', {name:'30 days'})).toHaveAttribute('aria-pressed','true')
+  await expect(dialog).toContainText('₹83,900')
+  const cursor = dialog.getByRole('slider', {name:'Explore daily prices'})
+  await expect(cursor).toHaveAttribute('aria-valuetext', /₹84,900/)
+  await cursor.press('Home')
+  await expect(cursor).toHaveAttribute('aria-valuetext', /₹87,900/)
+  await cursor.press('ArrowRight')
+  await expect(cursor).toHaveAttribute('aria-valuenow', '1')
+  await dialog.getByRole('button', {name:'1 year'}).click()
+  await expect(cursor).toHaveAttribute('aria-valuemax', '364')
+  await expect(cursor).toHaveAttribute('aria-valuenow', '364')
+  await expect(dialog).toContainText('₹99,900')
+  await page.keyboard.press('Escape')
+  await expect(trigger).toBeFocused()
+})
+
+test('keeps business history at the base unit price and hides prices for institutions', async ({page}) => {
+  await page.goto('/products/sony-wh-1000xm5?buyer=business')
+  await page.getByRole('button', {name:/5\+ units/}).click()
+  await expect(page.getByRole('status')).toContainText('₹1,03,455')
+  await page.getByRole('button', {name:/Price history/}).click()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toContainText('before bulk discounts')
+  await expect(dialog).toContainText('₹22,990')
+  await dialog.getByRole('button', {name:'Close'}).click()
+  await expect(page.getByRole('textbox', {name:'Quantity'})).toHaveValue('5')
+  await page.getByRole('banner').getByRole('link', {name:'Institutions'}).click()
+  await expect(page.getByText('Price on request').first()).toBeVisible()
+  await expect(page.getByRole('button', {name:/Price history/})).toHaveCount(0)
+  await expect(page.locator('main')).not.toContainText('₹')
+})
+
+test.describe('touch', () => {
+  test.use({ hasTouch: true })
+  test('on small screens the chart fits, changes range and accepts touch', async ({page}) => {
+    await page.setViewportSize({width: 320, height: 680})
+    await page.goto('/products/sony-wh-1000xm5')
+    await expect(page.getByRole('button', {name:'Price history', exact:true})).toHaveText('Price history')
+    await page.getByRole('button', {name:/Price history/}).click()
+    const dialog = page.getByRole('dialog')
+    const cursor = dialog.getByRole('slider')
+    for (const days of [60, 90, 30]) {
+      await dialog.getByRole('button', {name: days + ' days'}).click()
+      await expect(cursor).toHaveAttribute('aria-valuemax', String(days-1))
+      expect(await dialog.evaluate(el => el.scrollWidth - el.clientWidth)).toBeLessThanOrEqual(1)
+    }
+    await cursor.tap({position:{x:20,y:60}})
+    await expect(cursor).not.toHaveAttribute('aria-valuenow','29')
+  })
+})

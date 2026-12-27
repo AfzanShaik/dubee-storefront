@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" fill="none">
+  <defs>
+    <linearGradient id="side" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#f6f7fa"/>
+    </linearGradient>
+    <linearGradient id="paint" x1=".4" y1="0" x2=".4" y2="1">
+      <stop stop-color="#ffdb3e"/>
+      <stop offset="1" stop-color="#ffbd03"/>
+    </linearGradient>
+    <g id="tyre">
+      <path d="M-6-16 2-19C13-22 21-14 22-4S18 12 8 15L2 17Z" fill="#131419"/>
+      <ellipse rx="15.7" ry="17" fill="#31333c" stroke="#131419" stroke-width="2.4"/>
+      <ellipse rx="9" ry="10" fill="#fafbff" stroke="#131419" stroke-width="2"/>
+      <path d="M-7.8 2A8 9 0 0 0 6.6 5L-7.4-2Z" fill="#c3c8d0"/>
+      <ellipse rx="3.8" ry="4.4" fill="#ffc509" stroke="#131419" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <!-- Distant skyline -->
+  <circle cx="232" cy="61" r="48" fill="#ffdf69" opacity=".52"/>
+  <path fill="#f1ce69" opacity=".37" d="M6 109V85h9V73h14V48h23v18h9v-8h17v51Zm226-5V83h18V58h16V46h7V35h11v43h5v-8h7v34Z"/>
+  <path stroke="#f2c955" stroke-width="2" opacity=".6" stroke-linecap="round" d="M278 35V24M34 47v-6M12 109H3m20 0h61m159-5h47"/>
+  <path fill="#fff" opacity=".88" d="M134 17c.6-3.8 4.5-6.3 9-5.4 3.3-11 20-10.3 22.3 1 5.2-2.1 10.5.2 11.7 4.4ZM20 28c.8-4.2 4.7-5.9 8.7-5.1 2.7-8.2 15.9-7.1 16.9 1.1 3.6-.8 6.3.8 7.4 4Z"/>
+  <path fill="#654311" opacity=".12" d="m22 119 53-14 202 12q20 1 4 7l-71 30-175-26q-31-5-13-9Z"/>
+  <path fill="#653904" opacity=".19" d="m43 116 38-13 187 13-66 28Z"/>
+
+  <g stroke="#18191f" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5">
+    <!-- Undercarriage and far wheel -->
+    <ellipse cx="244" cy="117" rx="13" ry="15" fill="#17181e"/>
+    <path fill="#333640" d="m44 98 150 11 37 23-195-21v-8Z"/>
+    <path fill="#15161b" d="m48 108 185 19-5 7-174-18Z"/>
+    <path fill="#ff7754" d="m38 101 9 1v7l-9-1Z" stroke-width="2"/>
+    <path fill="#4b4d56" d="m110 111 41 4v12l-41-5Z" stroke-width="2"/>
+
+    <!-- White parcel box with roof and corner trim -->
+    <path fill="#d7dbe4" d="m167 43 40-16v73l-40 17Z"/>
+    <path fill="#fff" d="m43 31 39-15 125 11-40 16Z"/>
+    <path fill="url(#side)" d="m43 31 124 12v74L43 104Z"/>
+    <path fill="#ffca16" stroke="none" d="m44.3 94 121.5 12.4v9.2L44.3 103Z"/>
+    <path stroke="#bfc3cb" stroke-width="1.5" d="M51 36v54m108-44v57"/>
+    <path stroke="#18191f" stroke-width="2.2" d="M43 51h6v8h-6m0 20h6v8h-6"/>
+    <path stroke="#dcdfe6" stroke-width="2" d="m97 19-32 12m110-5-32 13"/>
+    <g transform="matrix(.89 .087 0 .89 78 42)" stroke="none">
+      <g transform="rotate(-12 30 30)">
+        <path d="M30 27C7 25 2 17 7 9C12 1 24 5 30 27ZM30 27C53 25 58 17 53 9C48 1 36 5 30 27Z" fill="#fff" stroke="#131419" stroke-width="4.5"/>
+        <path d="M11 26Q11 22 17 22H43Q49 22 49 26V31C49 45 40 52 30 57C20 52 11 45 11 31Z" fill="#131419"/>
+        <path d="M12 26H48V31L47.8 33H12.2L12 31ZM14 39H46Q44 43 40 46H20Q16 43 14 39Z" fill="#ffc400"/>
+      </g>
+    </g>
+
+    <!-- Cab -->
+    <path d="m171 53 36-15q2-1 5-.7l32 3.2q4 .5 6 4l20 29q2 3 2 9v32l-38 16-63-7Z" fill="#ed9b02"/>
+    <path d="m171 53 36-15q2-1 5-.7l32 3.2q2 .2 4 2.1l-37 15Z" fill="#ffe577"/>
+    <path d="m171 53 36 3.7q4 .3 6 4l19 28q2 3 2 8v33l-63-6.4Z" fill="url(#paint)"/>
+    <path d="m179 62 26 2q2 .2 3 2l13 20-42-4Z" fill="#364152"/>
+    <path d="m182 65 14 1-15 14V66Zm21 2 3 .3-14 14-4-.3Z" fill="#617087" stroke="none"/>
+    <path d="m218 62 29-12 17 25-29 12Z" fill="#263142"/>
+    <path d="m221 63 14.5-6-3.2 21.8Zm22-8.7 3.2-1.4 1.4 2.4-3.9 25.2-5.5 2.2Z" fill="#495970" stroke="none"/>
+    <path d="M179 87v25m43-23v20" stroke="#b87c04" stroke-width="1.4"/>
+    <path d="m184 90 7 .7" stroke-width="3"/>
+    <path d="m228 84-4-3v-6" stroke-width="2"/>
+    <rect x="219" y="68" width="7" height="12" rx="2.5" fill="#323642"/>
+    <path d="m245 101 15-6m-15 11 15-6" stroke-width="2.7"/>
+    <path d="m236 102 5-2v10l-5 2m35-25-6 3v10l6-3" fill="#fff9cf" stroke-width="1.8"/>
+    <path d="m234 119 40-17v12l-40 17-11-1.2V118Z" fill="#363943"/>
+    <path d="M234 120v10m15-12 11-5" stroke-width="2"/>
+    <path d="m249 118 11-5" stroke="#ffe687" stroke-width="3.5"/>
+    <path d="M182 124c0-29.5 39-28.4 41 5Z" fill="#1a1b20"/>
+  </g>
+  <use href="#tyre" x="76" y="115"/>
+  <use href="#tyre" x="202" y="129"/>
+  <g stroke-linecap="round">
+    <path stroke="#ffbb0e" stroke-width="3.5" d="m10 55 26 2.6M4 80l29 3m61 55 31 4"/>
+    <path stroke="#262632" stroke-width="2.2" d="m20 65 43 4m-58-5 5 .5m11 30 13 1.5m91-7 19 2m-88-4 13 1.4"/>
+  </g>
+</svg>

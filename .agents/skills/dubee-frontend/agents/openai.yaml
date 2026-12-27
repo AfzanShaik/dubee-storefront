@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dubee Frontend"
+  short_description: "Build, refine and verify Dubee storefront features"
+  default_prompt: "Use $dubee-frontend to implement and test a Dubee storefront change."

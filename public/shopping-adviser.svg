@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <path fill="#ffca16" d="M30 19a9 9 0 0 1-1.6 5.3l1.3 5.7-6.5-2.6H19a10 10 0 0 1-8-4.5L23 9a9.8 9.8 0 0 1 7 10Z"/>
+  <path fill="#fff" stroke="#141519" stroke-width="2.1" stroke-linejoin="round" d="M3 25.5l1.4-7A10 10 0 0 1 13 3h2a10 10 0 0 1 0 20h-5Z"/>
+  <!-- The message lines use the same angle as the stripes in the Dubee logo. -->
+  <path stroke="#141519" stroke-width="2.4" stroke-linecap="round" d="m8 12.5 11-2.3M9 17l6-1.2"/>
+</svg>

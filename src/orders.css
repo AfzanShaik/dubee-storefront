@@ -1,0 +1,179 @@
+/* Order history */
+.order-page { max-width: 1160px; margin-inline: auto }
+.orders-heading, .order-controls, .order-controls > div, .order-controls button,
+.order-search, .order-meta, .order-note, .order-items a, .shipment-state strong,
+.track-heading, .shipment-banner, .tracking-history > div, .order-total, .order-destination {
+  display: flex;
+  align-items: center;
+}
+.orders-heading, .order-controls, .order-note, .tracking-history > div, .order-total { justify-content: space-between; gap: 16px }
+.orders-heading p, .track-heading p, .order-note, .tracking-history > div span, .order-summary > p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 7px;
+}
+.order-search { width: 350px; gap: 12px; padding-inline: 15px; border: 1px solid #d8dadd; border-radius: 11px }
+.order-search input { flex: 1; font-size: 14px; height: 44px; outline: 0 }
+.order-search:focus-within { border-color: #ac8b09; box-shadow: 0 0 0 3px #ffcc1530 }
+.order-controls { margin-top: 20px; border-bottom: 1px solid var(--line) }
+.order-controls > div { gap: clamp(24px,3vw,44px) }
+.order-controls button { gap: 9px; padding: 19px 1px; font-size: 15px; color: var(--muted); font-weight: 720 }
+.order-controls button[aria-pressed=true] { color: var(--ink); box-shadow: inset 0 -3px var(--gold) }
+.order-controls button:hover { color: var(--ink) }
+.order-controls button span { display: inline-grid; place-items: center; min-width: 23px; height: 21px; padding-inline: 6px; background: #f0f1f3; border-radius: 7px; font-size: 12px }
+.order-controls button[aria-pressed=true] span { background: #fff1b9 }
+.order-controls select { font-size: 13px; font-weight: 650; padding: 9px 12px }
+.order-note { margin: 16px 0 19px; font-size: 12px }
+.order-note span:first-child { font-size: 14px; color: var(--ink); font-weight: 780; white-space: nowrap }
+.order-list { display: grid; gap: 20px }
+.order-card, .shipment-panel, .order-summary { border: 1px solid #dedfe3; border-radius: 16px; min-width: 0 }
+.order-meta { gap: 22px; padding: 13px 24px; font-size: 13px; background: #f7f8f9; color: #5d6069; border-radius: 15px 15px 0 0; border-bottom: 1px solid var(--line) }
+.order-meta a, .order-meta b { color: var(--ink); font-weight: 770 }
+.order-meta a { font-size: 14px }
+.order-meta a:hover, .order-items a:hover strong { text-decoration: underline; text-underline-offset: 3px }
+.order-meta > span:nth-child(3):not(.order-badge) { padding-left: 20px; border-left: 1px solid #d2d5d8 }
+.order-badge { display: inline-flex; align-items: center; gap: 5px; background: #fff1c0; color: #724806; padding: 4px 10px; border-radius: 18px; font-size: 12px; font-weight: 730 }
+.order-badge:is(.out,.transit,.shipped) { background: #e9f2ff; color: #2153a6 }
+.order-badge.delivered { background: #e4f4ec; color: #076643 }
+.order-meta .order-badge { margin-left: auto }
+.order-body { display: grid; grid-template-columns: minmax(0,1.43fr) minmax(0,1fr) 160px; align-items: center; gap: 28px; padding: 22px 24px }
+.order-items, .shipment-progress, .tracking-history ol { list-style: none; padding: 0; margin: 0 }
+.order-items { display: grid; gap: 15px }
+.order-items a { gap: 18px; line-height: 1.45 }
+.order-items strong { font-size: 15px; font-weight: 760 }
+.order-items small, .shipment-state small { display: block; margin-top: 6px; font-size: 13px; color: var(--muted) }
+.order-art { flex: none; width: 82px; height: 82px; padding: 8px; border-radius: 11px; background: var(--paper) }
+.order-art img { width: 100%; height: 100%; mix-blend-mode: multiply }
+.shipment-state { font-size: 14px; padding-left: clamp(18px,2vw,34px); border-left: 1px solid var(--line) }
+.shipment-state strong { gap: 8px; font-size: 16px; letter-spacing: -.015em; margin-bottom: 5px }
+.shipment-state:is(.out,.transit) strong { color: #2153a6 }
+.shipment-state.delivered strong { color: var(--green) }
+.shipment-state small { margin-top: 4px }
+.order-body > a { font-size: 14px; height: 43px; padding-inline: 9px }
+
+/* Tracking */
+.track-heading { flex-wrap: wrap; gap: 8px 16px; margin-bottom: 25px }
+.track-heading p { margin: 0 0 0 auto }
+.tracking-layout { display: grid; grid-template-columns: minmax(0,1.85fr) minmax(320px,1fr); gap: 28px; align-items: start }
+.shipment-banner { padding: 26px 26px 26px 30px; gap: 12px; background: linear-gradient(110deg,#fff9e6,#fff0af); border-radius: 15px 15px 0 0; min-height: 186px }
+.shipment-banner b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .085em; margin-bottom: 8px; color: #715005 }
+.shipment-banner h2 { font-size: clamp(25px,2.35vw,36px); letter-spacing: -.045em }
+.shipment-banner p { margin-top: 9px; font-size: 14px; line-height: 1.6; color: #494535 }
+.shipment-banner time { display: block; margin-top: 12px; font-size: 12px; color: #685b36 }
+.shipment-banner img { width: 34%; max-width: 240px; height: auto; margin-left: auto }
+.shipment-progress { display: flex; padding: 30px 16px 26px }
+.shipment-progress li { flex: 1 1 0; position: relative; text-align: center; font-size: 12px; font-weight: 710; color: var(--muted) }
+.shipment-progress li::before { content: ''; position: absolute; top: 12px; width: 100%; right: 50%; height: 3px; background: #e6e8eb }
+.shipment-progress li:first-child::before { display: none }
+.shipment-progress li span { margin: 0 auto 10px; width: 27px; height: 27px; background: white; border: 2px solid #dde0e5; display: grid; place-items: center; border-radius: 50%; position: relative; z-index: 1 }
+.shipment-progress li.done, .shipment-progress li[aria-current] { color: var(--ink) }
+.shipment-progress li.done span { color: white; background: var(--green); border-color: var(--green) }
+.shipment-progress li.done::before, .shipment-progress li[aria-current]::before { background: var(--green) }
+.shipment-progress li[aria-current]:not(.done) span { background: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 4px #fff4c5 }
+.shipment-progress li[aria-current]:not(.done) span::before { content: ''; background: var(--ink); width: 9px; height: 9px; border-radius: 50% }
+.shipment-info { display: grid; grid-template-columns: 1fr 1fr; margin: 0 28px; padding-block: 20px; border-top: 1px solid var(--line); gap: 20px }
+.shipment-info > div + div { border-left: 1px solid var(--line); padding-left: 26px }
+.shipment-info dt, .order-destination span { color: var(--muted); font-size: 13px; margin-bottom: 4px; display: block }
+.shipment-info dd, .order-destination strong { font-size: 15px; font-weight: 760 }
+.tracking-code dd { display: flex; align-items: center; gap: 8px; flex-wrap: wrap }
+.tracking-code dd > span { user-select: all }
+.tracking-code button { display: grid; place-items: center; width: 34px; height: 34px; margin-block: -6px; border-radius: 7px; color: #555963 }
+.tracking-code button:hover { background: var(--paper); color: var(--ink) }
+.tracking-code .copy-note { font-size: 12px; color: var(--green); margin-top: 8px }
+.order-summary { padding: 24px }
+.order-summary h2, .tracking-history h2 { font-size: 22px }
+.order-summary .order-items { padding-block: 20px; margin-top: 18px; border-block: 1px solid var(--line) }
+.order-summary .order-items a { gap: 14px }
+.order-summary .order-art { width: 70px; height: 70px }
+.order-summary .order-items strong { font-size: 14px }
+.order-summary .order-items small { margin-top: 3px }
+.order-summary .order-items b { display: block; margin-top: 5px; font-size: 14px }
+.order-total { padding: 16px 0; font-weight: 710; font-size: 15px; border-bottom: 1px solid var(--line) }
+.order-total strong { font-size: 19px; letter-spacing: -.03em }
+.order-destination { align-items: flex-start; gap: 10px; padding-top: 18px }
+.tracking-history { margin-top: 33px }
+.tracking-history > div span { margin-top: 0; font-size: 12px; white-space: nowrap }
+.tracking-history ol { margin-top: 24px; padding-left: 8px }
+.tracking-history li { position: relative; display: flex; align-items: flex-start; gap: 16px; justify-content: space-between; padding: 0 0 23px 25px }
+.tracking-history li::before { content: ''; position: absolute; left: 0; top: 11px; bottom: -10px; width: 2px; background: #e1e5e6 }
+.tracking-history li:last-child::before { display: none }
+.tracking-history li::after { content: ''; position: absolute; top: 5px; left: -5px; width: 12px; height: 12px; border-radius: 50%; background: #c3c7ce; box-shadow: 0 0 0 3px white }
+.tracking-history li:first-child::after { background: var(--green); box-shadow: 0 0 0 4px #dff3ea }
+.tracking-history li:last-child { padding-bottom: 0 }
+.tracking-history h3 { font-size: 15px; line-height: 1.45 }
+.tracking-history p, .tracking-history time { color: var(--muted); font-size: 14px; line-height: 1.55; margin-top: 4px }
+.tracking-history time { margin-top: 1px; white-space: nowrap; font-size: 13px }
+
+@media(max-width:1000px) {
+  .tracking-layout { grid-template-columns: minmax(0,1.65fr) minmax(280px,1fr); gap: 18px }
+  .order-body { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr) 135px; padding: 18px; gap: 16px }
+  .order-art { width: 66px; height: 66px }
+  .order-items a { gap: 12px }
+  .shipment-info { margin-inline: 18px; gap: 12px }
+  .shipment-info > div + div { padding-left: 14px }
+  .shipment-info dd { font-size: 14px }
+  .shipment-progress { padding-inline: 6px }
+  .shipment-progress li { font-size: 11px }
+  .shipment-banner, .order-summary { padding: 19px }
+  .tracking-history li { flex-direction: column; gap: 4px }
+  .tracking-history time { font-size: 12px }
+  .order-summary .order-art { width: 54px; height: 54px }
+}
+@media(max-width:760px) {
+  .orders-heading { display: block }
+  .order-search { width: 100%; margin-top: 18px; border-radius: 9px }
+  .order-search input { height: 42px }
+  .order-controls { display: grid; gap: 13px; border: 0; margin-top: 3px; grid-template-columns: 1fr }
+  .order-controls > div { border-bottom: 1px solid var(--line); gap: 8px; justify-content: space-between }
+  .order-controls button { font-size: 13px; padding: 14px 0; gap: 5px }
+  .order-controls button span { font-size: 11px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 5px }
+  .order-controls select { justify-self: start; padding: 9px; max-width: 100% }
+  .order-note { margin: 12px 0 17px; font-size: 12px }
+  .order-note span:first-child { display: none }
+  .order-list { gap: 16px }
+  .order-meta { display: grid; grid-template-columns: auto auto; padding: 12px 15px; gap: 6px 13px; font-size: 12px }
+  .order-meta > a { order: -2 }
+  .order-meta .order-badge { order: -1; margin-left: auto }
+  .order-meta > span:nth-child(3):not(.order-badge) { margin-left: auto; border-left: 0; padding-left: 0 }
+  .order-badge { font-size: 11px; padding: 4px 8px }
+  .order-body { grid-template-columns: minmax(0,1fr); gap: 14px; padding: 15px }
+  .order-items strong { font-size: 14px }
+  .order-items small, .shipment-state small { font-size: 12px; margin-top: 3px }
+  .order-art { width: 60px; height: 60px }
+  .order-body > a { height: 41px }
+  .shipment-state { border: 0; padding: 13px 0 0; border-top: 1px solid var(--line); font-size: 13px }
+  .shipment-state strong { margin-bottom: 4px; font-size: 15px }
+  .track-heading { margin-bottom: 18px; gap: 8px 10px }
+  .track-heading h1 { font-size: clamp(21px,5.7vw,28px) }
+  .track-heading p { width: 100%; font-size: 12px }
+  .tracking-layout { grid-template-columns: minmax(0,1fr); gap: 24px }
+  .shipment-banner { padding: 18px; position: relative; min-height: 144px }
+  .shipment-banner img { position: absolute; max-width: 120px; bottom: 34px; right: 10px; width: 32% }
+  .shipment-banner h2 { font-size: 23px }
+  .shipment-banner p { max-width: 66%; font-size: 13px; line-height: 1.45 }
+  .shipment-banner time { font-size: 11px; margin-top: 14px }
+  .shipment-banner b { font-size: 11px }
+  .shipment-progress { padding: 22px 4px 18px }
+  .shipment-progress li { font-size: 10px; overflow-wrap: normal; padding-inline: 2px }
+  .shipment-progress li span { width: 21px; height: 21px }
+  .shipment-progress li::before { top: 9px }
+  .shipment-info { margin-inline: 14px; padding-block: 15px; grid-template-columns: auto 1fr }
+  .shipment-info dt { font-size: 12px }
+  .shipment-info dd { font-size: 13px }
+  .tracking-history { margin-top: 24px }
+  .tracking-history h2,.order-summary h2 { font-size: 19px }
+  .tracking-history p { font-size: 13px }
+  .order-summary .order-art { width: 66px; height: 66px }
+}
+@media(max-width:460px) {
+  .shipment-info { grid-template-columns: 1fr }
+  .shipment-info > div + div { border: 0; padding-left: 0 }
+}
+@media(max-width:365px) {
+  .order-controls button { font-size: 12px; gap: 3px }
+  .order-meta { gap: 5px 4px }
+  .order-meta > span { font-size: 11px }
+  .track-heading { column-gap: 6px }
+  .shipment-progress li { font-size: 9px }
+  .shipment-banner { padding: 14px }
+}
